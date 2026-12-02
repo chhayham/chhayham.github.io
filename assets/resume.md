@@ -3,94 +3,105 @@ layout: default
 title: Resume
 ---
 
-# **Chhay Ham**
+# Chhay Ham
 
-## **ABOUT ME**
+**Kubernetes Platform Engineer**
+Seattle, WA
+[chhayham@gmail.com](mailto:chhayham@gmail.com) | [LinkedIn](https://www.linkedin.com/in/chhayham) | [GitHub](https://github.com/chhayham) | [Webpage](https://chhayham.github.io)
 
-Results-driven **Platform Engineer** with a strong passion for **empowering developers** through **CI/CD best practices, Infrastructure as Code (IaC), and Configuration as Code**. Experienced in designing, automating, and maintaining scalable cloud infrastructure to optimize development workflows and enhance system reliability.
+---
 
-## **PROFESSIONAL EXPERIENCE**
+## Summary
 
-### **Sonos, Inc** (March 2019 – August 2024)  
+Kubernetes Platform Engineer with extensive experience specializing in developer empowerment through CI/CD excellence, Infrastructure as Code, and Configuration as Code. Proven track record across 10+ years architecting and automating enterprise-scale Kubernetes and cloud infrastructure to accelerate development workflows, enhance system reliability, and enable seamless continuous delivery pipelines.
 
-Senior DevOps Engineer \| Seattle, WA
+---
 
-- Designed and maintained **Terraform** and **Terragrunt** modules to provision AWS resources, including **EKS clusters, ArgoCD, DataDog monitoring, and network peering**.
-- Automated **EC2 infrastructure management** using **Ansible** and optimized Kubernetes deployments via **Helm charts**.
-- Developed and managed **CI/CD pipelines** for Docker image builds using **Jenkins (Groovy) and GitHub Actions**.
-- Implemented **tiered infrastructure deployment workflows** using GitHub Actions, improving efficiency and scalability.
+## Professional Experience
 
-### **PACCAR ITD (via CyberCoders)** (September 2018 – October 2018)  
+### Sonos, Inc — Seattle, WA
+**Senior DevOps Engineer** | March 2019 – August 2024
 
-**Cloud Engineer** \| Renton, WA
+- Architected and maintained enterprise-scale Kubernetes platforms (EKS) using Terraform and Terragrunt, providing self-service infrastructure capabilities including ArgoCD, DataDog monitoring, and network peering for development teams.
+- Orchestrated large-scale containerized workloads on Kubernetes and managed EC2 infrastructure using Ansible, streamlining deployments through optimized Helm chart strategies.
+- Built and maintained robust CI/CD pipelines for Docker image builds using Jenkins (Groovy) and GitHub Actions, enabling reliable and automated software delivery.
+- Engineered tiered infrastructure deployment workflows using GitHub Actions, establishing scalable and repeatable deployment processes across environments.
 
-- Designed and implemented **AWS-based high-performance computing and machine learning environments**.
-- Developed cloud storage solutions, integrating security best practices and compliance measures.
-- Automated infrastructure provisioning and deployment using **VSTS and AWS CloudFormation**.
+### Amazon Web Services (AWS) — Commerce Platform — Seattle, WA
+**Systems Engineer** | June 2017 – June 2018
 
-### **Amazon Web Services (AWS) | Commerce Platform** (June 2017 – June 2018)  
+- Built and scaled AWS-hosted infrastructure supporting critical billing and commerce services, ensuring high availability and performance.
+- Provided operational support for MySQL databases across on-premises and AWS RDS environments, maintaining data integrity and system reliability.
+- Developed Python-based monitoring applications using the Django framework to enhance operational visibility and proactive issue detection.
+- Coached and developed engineers across teams, strengthening organizational problem-solving capabilities and technical depth.
 
-**Systems Engineer** \| Seattle, WA
+### Amazon Web Services (AWS) — Kinesis Streams — Seattle, WA
+**Systems Engineer** | March 2017 – June 2017
 
-- Architected, deployed, and optimized AWS-hosted infrastructure to support **billing and commerce services**.
-- Provided **operational support** for MySQL databases in **on-premises and AWS RDS environments**.
-- Designed and maintained **Python-based monitoring applications** leveraging the Django framework.
-- Mentored junior engineers, improving team efficiency and problem-solving capabilities.
+- Automated critical operational tasks through custom-built system management tools, reducing manual intervention and improving efficiency.
+- Supported the launch of Kinesis Streams services across new AWS regions, contributing to global service expansion.
+- Managed infrastructure operations within AWS GovCloud, maintaining strict ITAR-compliant environments.
 
-### **Amazon Web Services (AWS) | Kinesis Streams** (March 2017 – June 2017)  
+### Amazon Web Services (AWS) — Kinesis Streams — Seattle, WA
+**Support Engineer** | August 2016 – March 2017
 
-**Systems Engineer** \| Seattle, WA
+- Delivered operational support for large-scale distributed systems, ensuring consistent service availability and performance.
+- Contributed to the launch of Kinesis Streams in new AWS regions, enabling broader customer access to streaming capabilities.
+- Performed system administration and operational support for AWS GovCloud infrastructure.
 
-- Automated **operational tasks** with custom-built system management tools.
-- Supported the launch of **Kinesis Streams services** in new AWS regions.
-- Managed infrastructure in **AWS GovCloud (ITAR-compliant environment)**.
+### Amazon Web Services (AWS) — EC2 — Seattle, WA
+**Support Engineer** | September 2015 – August 2016
 
-### **Amazon Web Services (AWS) | Kinesis Streams** (August 2016 – March 2017)  
+- Mentored new engineers through the AWS Intelligence Initiative program, accelerating onboarding and skill development.
+- Supported new AWS region deployments as a build engineer, contributing to geographic service expansion.
 
-**Support Engineer** \| Seattle, WA
+### Amazon — North America Fulfillment Centers — Sumner, WA
+**IT Support Engineer II & Sr. IT Technician** | February 2013 – September 2015
 
-- Provided **operational support** for large-scale distributed systems.
-- Assisted in launching Kinesis Streams in new AWS regions.
-- Conducted **AWS GovCloud** system administration.
+- Managed large-scale IT infrastructure projects across North American fulfillment centers, supporting mission-critical logistics operations.
+- Delivered comprehensive IT support for fulfillment center operations, rapidly troubleshooting critical infrastructure disruptions.
+- Provided Tier 1 support for Kiva Mobile Fulfillment Systems, ensuring uninterrupted warehouse automation.
+- Led small to mid-sized IT projects, collaborating effectively with cross-functional teams to deliver infrastructure improvements.
 
-### **Amazon Web Services (AWS) | EC2** (September 2015 – August 2016)  
+---
 
-**Support Engineer** \| Seattle, WA
+## Technical Skills
 
-- Mentored new engineers in the **AWS Intelligence Initiative program**.
-- Supported **new AWS region deployments** as a build engineer.
+| Category | Skills |
+|----------|--------|
+| Containerization & Orchestration | Kubernetes, Docker, Helm |
+| Infrastructure & Cloud | AWS (EKS, EC2, RDS), Terraform, Ansible, CloudFormation, Terragrunt, VSTS |
+| CI/CD & Automation | Jenkins (Groovy), GitHub Actions, ArgoCD |
+| Monitoring & Observability | DataDog, PagerDuty |
+| Programming | Go, Python, JavaScript |
+| Tools & Platforms | Git, Akamai, Agile/Scrum |
 
-### **Amazon | North America Fulfillment Centers** (October 2014 – September 2015)  
+---
 
-**IT Support Engineer II** \| Sumner, WA
+## Selected Projects
 
-- Managed **large-scale IT infrastructure projects** across North American fulfillment centers.
-- Provided Tier 1 support for **Kiva Mobile Fulfillment Systems**.
+### Kubernetes Platform & CI/CD Transformation | Sonos, Inc
+- Migrated Kubernetes infrastructure from KOPS (Helmfiles) to AWS EKS using Terraform and Terragrunt, reducing deployment times from hours to minutes.
+- Architected enterprise-scale EKS clusters with ArgoCD for continuous deployment and DataDog for comprehensive observability.
+- Developed reusable Terraform and Terragrunt modules, standardizing infrastructure provisioning and deployment workflows across teams.
+- Engineered a comprehensive CI/CD platform spanning Jenkins and GitHub Actions, enabling automated Docker image builds and deployments.
 
-### **Amazon | North America Fulfillment Centers** (February 2013 – October 2014)  
+### Kinesis Streams Global Expansion | Amazon Web Services (AWS)
+- Supported the launch of Kinesis Streams services across new AWS regions, coordinating with EC2, S3, and DynamoDB teams to resolve interdependent service dependencies.
+- Managed infrastructure operations within AWS GovCloud, maintaining strict ITAR-compliant environments.
 
-**Sr. IT Technician** \| Sumner, WA
+---
 
-- Provided **IT support for fulfillment center operations**, troubleshooting critical infrastructure issues.
+## Education
 
-- Led **small to mid-sized IT projects**, collaborating with cross-functional teams.
-
-## **TECHNICAL SKILLS**
-
-
-| DevOps, SRE | Cloud Platforms | Programming |
-| CI/CD (Jenkins, GitHub Actions) | AWS (EKS, EC2, RDS) | Go, Python, JavaScript |
-| Kubernetes | Terraform, Ansible | Helm, Groovy |
-| Infrastructure as Code | DataDog, PagerDuty | Agile, Git, Akamai |
-
-## **EDUCATION & CERTIFICATIONS**
-
-**Associate of Applied Technology, Computer Networking & Information Systems Security**  
+**Associate of Applied Technology, Computer Networking & Information Systems Security**
 Clover Park Technical College, Lakewood, WA (2011)
 
-## **KEY HIGHLIGHTS**
+---
 
-- **8+ years** of experience in **DevOps, platform engineering, and cloud infrastructure**.
-- Extensive expertise in **AWS, Kubernetes, Terraform, and CI/CD automation**.
-- Strong background in **mentoring and training junior engineers**.
-- Proven ability to **optimize infrastructure, improve system reliability, and automate complex workflows**.
+## Key Strengths
+
+- Deep expertise in Kubernetes (EKS), Terraform, and CI/CD automation for platform engineering
+- Extensive experience building self-service Kubernetes platforms and developer tooling
+- Proven ability to optimize infrastructure, strengthen system reliability, and streamline complex deployment workflows
+- Consistent track record of mentoring and developing engineering talent
